@@ -1,0 +1,82 @@
+{
+  "project_info": {
+    "project_number": "461469662190",
+    "project_id": "major-fall",
+    "storage_bucket": "major-fall.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:461469662190:android:c39971719354cdd39decff",
+        "android_client_info": {
+          "package_name": "com.example.fall_guardian"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "461469662190-r8896ltsmuupoq707jo1ei92ifc4dlv3.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCOCmjr42WkDwoJSVU6JenA1nK_zoxiZwU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "461469662190-r8896ltsmuupoq707jo1ei92ifc4dlv3.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "461469662190-aeavmfdqvnebqek9met4r1jc29hcaojg.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.fallGuardian"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:461469662190:android:258197f7db9b2af29decff",
+        "android_client_info": {
+          "package_name": "com.fiero.fall_detection_app"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "461469662190-r8896ltsmuupoq707jo1ei92ifc4dlv3.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCOCmjr42WkDwoJSVU6JenA1nK_zoxiZwU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "461469662190-r8896ltsmuupoq707jo1ei92ifc4dlv3.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "461469662190-aeavmfdqvnebqek9met4r1jc29hcaojg.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.fallGuardian"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
